@@ -2,15 +2,15 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "api/index.php": {
-      "runtime": "vercel-php@0.7.3"
+      "runtime": "vercel-php@0.7.3",
+      "includeFiles": "**"
     }
   },
-  "rewrites": [
-    { "source": "/", "destination": "/api/index.php?__route=index.php" },
-    { "source": "/admin", "destination": "/api/index.php?__route=admin/index.php" },
-    { "source": "/admin/", "destination": "/api/index.php?__route=admin/index.php" },
-    { "source": "/deposit", "destination": "/api/index.php?__route=deposit/index.php" },
-    { "source": "/deposit/", "destination": "/api/index.php?__route=deposit/index.php" },
-    { "source": "/(.*)\\.php", "destination": "/api/index.php?__route=$1.php" }
+  "routes": [
+    { "src": "^/$", "dest": "/api/index.php?__route=index.php" },
+    { "src": "^/admin/?$", "dest": "/api/index.php?__route=admin/index.php" },
+    { "src": "^/deposit/?$", "dest": "/api/index.php?__route=deposit/index.php" },
+    { "src": "^/(.+\\.php)$", "dest": "/api/index.php?__route=$1" },
+    { "handle": "filesystem" }
   ]
 }
