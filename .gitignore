@@ -1,0 +1,5 @@
+*.sql
+supabase_import_parts/
+scratch/
+.env
+.env.*

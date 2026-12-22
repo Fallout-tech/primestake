@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROVIXO BET — Brand Logo Showcase</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --bg: #090e15;
+      --card: #121926;
+      --border: #1f2a3d;
+      --primary: #0ab646;
+      --primary-light: #1fd062;
+      --text: #ffffff;
+      --text-muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 30px 20px 60px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .container {
+      width: 100%;
+      max-width: 900px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #ffffff 40%, var(--primary-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p.sub {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    }
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .badge {
+      background: rgba(10, 182, 70, 0.15);
+      color: var(--primary-light);
+      border: 1px solid rgba(10, 182, 70, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .logo-display {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background: #060b10;
+      border-radius: 12px;
+      border: 1px dashed var(--border);
+      overflow: hidden;
+    }
+    .logo-display.white-bg {
+      background: #f8fafc;
+    }
+    .logo-display img, .logo-display object {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .btn-group {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      background: rgba(255,255,255,0.06);
+      color: #fff;
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn:hover {
+      background: rgba(10, 182, 70, 0.2);
+      border-color: var(--primary);
+      color: var(--primary-light);
+    }
+    .btn.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .btn.primary:hover {
+      background: var(--primary-light);
+    }
+    .header-preview {
+      background: #0d131f;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 14px;
+    }
+    .header-nav {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .header-nav span.active {
+      color: var(--primary-light);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>ROVIXO BET Brand Logo</h1>
+      <p class="sub">Vibrant Sports Green & White Theme &bull; Faint Geometric Mesh Background &bull; Crisp Overlay Typography</p>
+    </header>
+
+    <!-- 1. SVG Vector Logo -->
+    <div class="card">
+      <div class="card-title">
+        <span><i class="fa-solid fa-vector-square" style="color:var(--primary-light)"></i> Scalable Vector Logo (SVG)</span>
+        <span class="badge">Recommended for Web</span>
+      </div>
+      <div class="logo-display">
+        <img src="assets/img/rovixo_logo.svg" alt="ROVIXO BET Logo" style="max-height: 180px; width: 100%; object-fit: contain;">
+      </div>
+      <div class="btn-group">
+        <a href="assets/img/rovixo_logo.svg" download="rovixo_logo.svg" class="btn primary"><i class="fa-solid fa-download"></i> Download SVG</a>
+        <a href="assets/img/rovixo_logo.svg" target="_blank" class="btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Raw SVG</a>
+      </div>
+    </div>
+
+    <!-- 2. Raster AI Concept Logo -->
+    <div class="card">
+      <div class="card-title">
+        <span><i class="fa-solid fa-image" style="color:var(--primary-light)"></i> High-Res Master Render (PNG / JPG)</span>
+        <span class="badge">Master Graphic</span>
+      </div>
+      <div class="logo-display">
+        <img src="assets/img/rovixo_logo.jpg" alt="ROVIXO BET Rendered Logo" style="max-height: 280px; width: 100%; object-fit: contain; border-radius: 8px;">
+      </div>
+      <div class="btn-group">
+        <a href="assets/img/rovixo_logo.png" download="rovixo_logo.png" class="btn primary"><i class="fa-solid fa-download"></i> Download PNG</a>
+        <a href="assets/img/rovixo_logo.jpg" target="_blank" class="btn"><i class="fa-solid fa-eye"></i> View Full Resolution</a>
+      </div>
+    </div>
+
+    <!-- 3. Icon / Mobile Emblem -->
+    <div class="card">
+      <div class="card-title">
+        <span><i class="fa-solid fa-shield-halved" style="color:var(--primary-light)"></i> App Icon & Monogram Shield</span>
+        <span class="badge">Mobile & Favicon</span>
+      </div>
+      <div style="display:flex; gap: 20px; align-items:center; justify-content:center; padding: 20px 0;">
+        <img src="assets/img/rovixo_icon.svg" alt="ROVIXO Icon" style="width: 96px; height: 96px;">
+        <img src="assets/img/rovixo_icon.svg" alt="ROVIXO Icon" style="width: 64px; height: 64px;">
+        <img src="assets/img/rovixo_icon.svg" alt="ROVIXO Icon" style="width: 48px; height: 48px;">
+        <img src="assets/img/rovixo_icon.svg" alt="ROVIXO Icon" style="width: 32px; height: 32px;">
+      </div>
+      <div class="btn-group" style="justify-content:center;">
+        <a href="assets/img/rovixo_icon.svg" download="rovixo_icon.svg" class="btn primary"><i class="fa-solid fa-download"></i> Download Icon SVG</a>
+      </div>
+    </div>
+
+    <!-- 4. Header Bar Live Simulation -->
+    <div class="card">
+      <div class="card-title">
+        <span><i class="fa-solid fa-desktop" style="color:var(--primary-light)"></i> Live Header Simulation</span>
+        <span class="badge">In-App Preview</span>
+      </div>
+      <div class="header-preview">
+        <div style="display:flex; align-items:center; gap: 12px;">
+          <img src="assets/img/rovixo_icon.svg" alt="Logo" style="width: 34px; height: 34px;">
+          <div style="line-height:1.1;">
+            <b style="font-size:16px;letter-spacing:1px;color:#fff;">ROVIXO <span style="background:var(--primary);color:#021c0d;padding:1px 6px;border-radius:4px;font-size:11px;">BET</span></b>
+            <div style="font-size:9px;color:var(--text-muted);letter-spacing:1.5px;margin-top:2px;">PLAY SMART &bull; WIN BIG</div>
+          </div>
+        </div>
+        <div class="header-nav">
+          <span class="active"><i class="fa-solid fa-tower-broadcast"></i> Live</span>
+          <span><i class="fa-solid fa-futbol"></i> Sports</span>
+          <span><i class="fa-solid fa-ticket"></i> Betslip</span>
+        </div>
+        <div>
+          <button style="background:var(--primary);color:#fff;border:none;padding:6px 14px;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer;">Deposit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="psBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#281CE8" />
+      <stop offset="58%" stop-color="#2E47FF" />
+      <stop offset="100%" stop-color="#1926B8" />
+    </linearGradient>
+    <linearGradient id="psYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF04D" />
+      <stop offset="100%" stop-color="#FFE600" />
+    </linearGradient>
+    <filter id="psGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="200" height="200" rx="46" fill="url(#psBg)" />
+  <circle cx="166" cy="166" r="56" fill="#FFE600" opacity="0.2" />
+  <circle cx="34" cy="32" r="44" fill="#FFFFFF" opacity="0.08" />
+
+  <!-- Shield Crest -->
+  <path d="M100 26 L158 54 V104 C158 139 133 163 100 175 C67 163 42 139 42 104 V54 Z" fill="rgba(8,12,36,0.34)" stroke="rgba(255,255,255,0.42)" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Crown Peak -->
+  <path d="M72 68 L84 50 L100 62 L116 50 L128 68 Z" fill="url(#psYellow)" />
+
+  <!-- Bold Geometric P + Bolt -->
+  <path d="M74 78 H110 C125 78 135 87 135 100 C135 113 125 122 110 122 H92 V146 H74 Z M92 94 V107 H108 C114 107 118 104 118 100 C118 96 114 94 108 94 Z" fill="#FFFFFF" />
+  <path d="M112 116 L96 140 H110 L102 158 L128 130 H113 Z" fill="url(#psYellow)" filter="url(#psGlow)" />
+</svg>
